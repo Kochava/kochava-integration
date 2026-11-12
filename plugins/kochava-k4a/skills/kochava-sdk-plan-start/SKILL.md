@@ -1,11 +1,11 @@
 ---
-name: plan-start
+name: kochava-sdk-plan-start
 description: Start any Kochava measurement planning work - find out what the customer wants, whether a measurement plan already exists, who is involved and what can be read (the app's code, the Kochava account, another MMP's account), then hand off to the right planning skill. Use when the user asks to plan, set up, onboard or migrate an app's Kochava measurement. Not for writing integration code.
 ---
 
 # Start Kochava measurement planning
 
-Every integration runs from a measurement plan. This skill finds out where the customer is and hands off to the skill for their path. It asks only what it can't read, following plan-build's conversation rules.
+Every integration runs from a measurement plan. This skill finds out where the customer is and hands off to the skill for their path. It asks only what it can't read, following kochava-sdk-plan-build's conversation rules.
 
 ## 1. Read the docs
 
@@ -32,13 +32,13 @@ When the customer's first message already answers these, don't ask them again. S
 
 | Situation | Skill |
 |---|---|
-| A draft exists, or a plan with open questions for the person here: continue it | plan-revise |
-| Several drafts for the same product: merge them | plan-revise |
-| A plan exists, and the customer wants it changed | plan-revise |
+| A draft exists, or a plan with open questions for the person here: continue it | kochava-sdk-plan-revise |
+| Several drafts for the same product: merge them | kochava-sdk-plan-revise |
+| A plan exists, and the customer wants it changed | kochava-sdk-plan-revise |
 | A plan exists, and nothing needs changing | The integrate skill, with that plan |
-| No plan, another attribution provider in the app or its account | plan-migrate |
-| No plan, a Kochava SDK already in the app | plan-from-existing |
-| No plan, no measurement SDK | plan-build |
+| No plan, another attribution provider in the app or its account | kochava-sdk-plan-migrate |
+| No plan, a Kochava SDK already in the app | kochava-sdk-plan-from-existing |
+| No plan, no measurement SDK | kochava-sdk-plan-build |
 
 Pass on what you found, so the next skill doesn't ask again.
 

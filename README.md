@@ -30,6 +30,6 @@ Plans a Kochava measurement integration with you: which apps, events, consent, d
 /plugin install kochava-k4a@kochava-integration
 ```
 
-Set `KOCHAVA_API_KEY` to your Kochava API key so it can read your account. Then ask your agent to plan your Kochava measurement, or use `/kochava-k4a:plan-start`. In Claude's apps and ChatGPT, add this marketplace from the plugins settings; reading the account there needs sign-in support that isn't available yet.
+Set `KOCHAVA_API_KEY` to your Kochava API key so it can read your account. Then ask your agent to plan your Kochava measurement, or use `/kochava-k4a:kochava-sdk-plan-start`. In Claude's apps and ChatGPT, add this marketplace from the plugins settings; reading the account there needs sign-in support that isn't available yet.
 
 Documentation: [support.kochava.com](https://support.kochava.com)
