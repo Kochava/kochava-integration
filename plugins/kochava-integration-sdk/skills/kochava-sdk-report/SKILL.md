@@ -1,5 +1,5 @@
 ---
-name: report
+name: kochava-sdk-report
 description: Describe what an app's existing Kochava SDK integration does - start, events and their triggers, identity links, ATT, consent, deep links - and compare it with a Kochava measurement plan, without changing the app. Use when the user asks what Kochava measures in an app, for an integration report, or to check an app against a plan.
 ---
 

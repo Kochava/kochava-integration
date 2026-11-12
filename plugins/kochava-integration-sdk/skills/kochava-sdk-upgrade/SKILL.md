@@ -1,5 +1,5 @@
 ---
-name: upgrade
+name: kochava-sdk-upgrade
 description: Upgrade the Kochava SDK in an iOS or Android app to the current major version, one documented step at a time, keeping its events, identity links and deep links working and without sending a second install. Use when the user asks to update or upgrade Kochava, or when an app uses an older Kochava SDK.
 ---
 

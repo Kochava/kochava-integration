@@ -1,5 +1,5 @@
 ---
-name: verify
+name: kochava-sdk-verify
 description: Prove a Kochava SDK integration works on a simulator, emulator, device or browser - the SDK starts once with the right app GUID, sends the install, Kochava receives it, and events go out with their parameters. Use when the user asks to check, test, verify or troubleshoot Kochava.
 ---
 
