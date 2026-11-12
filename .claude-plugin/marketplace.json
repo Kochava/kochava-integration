@@ -4,7 +4,7 @@
     "name": "Kochava"
   },
   "metadata": {
-    "description": "Kochava's agent plugins for planning and integrating Kochava measurement in your apps."
+    "description": "Kochava's agent plugins: Kochava for Advertisers in your AI tool, and the Kochava SDK integrated into your apps."
   },
   "plugins": [
     {
@@ -28,19 +28,22 @@
       ]
     },
     {
-      "name": "kochava-k4a",
-      "source": "./plugins/kochava-k4a",
-      "description": "Plan a Kochava measurement integration with your AI tool, using your Kochava for Advertisers account: which apps, events, consent, deep links and settings the integration will follow.",
+      "name": "kochava-for-advertisers",
+      "source": "./plugins/kochava-for-advertisers",
+      "description": "Kochava for Advertisers in your AI tool: query live attribution and analytics data, run reports, manage campaigns, trackers and segments, and plan a Kochava measurement integration. No account needed to start: create a free account in the conversation.",
       "category": "productivity",
       "homepage": "https://support.kochava.com",
       "keywords": [
-        "measurement plan",
-        "onboarding",
-        "mobile measurement",
-        "attribution",
-        "mmp",
         "kochava for advertisers",
-        "migration"
+        "attribution",
+        "analytics",
+        "reporting",
+        "campaigns",
+        "trackers",
+        "segments",
+        "free app analytics",
+        "measurement plan",
+        "mmp"
       ]
     }
   ]
