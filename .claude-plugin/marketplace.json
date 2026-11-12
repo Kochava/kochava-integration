@@ -1,8 +1,10 @@
 {
   "name": "kochava-integration",
-  "owner": { "name": "Kochava" },
+  "owner": {
+    "name": "Kochava"
+  },
   "metadata": {
-    "description": "Kochava's agent plugins for integrating Kochava into your apps."
+    "description": "Kochava's agent plugins for planning and integrating Kochava measurement in your apps."
   },
   "plugins": [
     {
@@ -11,7 +13,35 @@
       "description": "Integrate Kochava mobile measurement and attribution into iOS, Android and web apps with your coding agent: integrate, upgrade, verify and report on the Kochava SDK.",
       "category": "development",
       "homepage": "https://support.kochava.com",
-      "keywords": ["mobile measurement", "attribution", "mmp", "sdk", "ios", "android", "web", "deep links", "consent", "events", "install verification"]
+      "keywords": [
+        "mobile measurement",
+        "attribution",
+        "mmp",
+        "sdk",
+        "ios",
+        "android",
+        "web",
+        "deep links",
+        "consent",
+        "events",
+        "install verification"
+      ]
+    },
+    {
+      "name": "kochava-k4a",
+      "source": "./plugins/kochava-k4a",
+      "description": "Plan a Kochava measurement integration with your AI tool, using your Kochava for Advertisers account: which apps, events, consent, deep links and settings the integration will follow.",
+      "category": "productivity",
+      "homepage": "https://support.kochava.com",
+      "keywords": [
+        "measurement plan",
+        "onboarding",
+        "mobile measurement",
+        "attribution",
+        "mmp",
+        "kochava for advertisers",
+        "migration"
+      ]
     }
   ]
 }

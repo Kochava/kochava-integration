@@ -1,0 +1,14 @@
+{
+  "name": "kochava-k4a",
+  "version": "1.6.1-dev",
+  "description": "Plan a Kochava measurement integration with your AI tool, using your Kochava for Advertisers account: which apps, events, consent, deep links and settings the integration will follow.",
+  "author": {
+    "name": "Kochava"
+  },
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Kochava for Advertisers",
+    "category": "Productivity"
+  }
+}
