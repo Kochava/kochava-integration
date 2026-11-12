@@ -15,7 +15,7 @@ Integrates the Kochava SDK into iOS, Android and web apps, upgrades an existing 
 /plugin install kochava-integration-sdk@kochava-integration
 ```
 
-Then ask your agent to integrate Kochava, or use a skill directly: `/kochava-integration-sdk:integrate`, `upgrade`, `verify` or `report`.
+Then ask your agent to integrate Kochava, or use a skill directly: `/kochava-integration-sdk:kochava-sdk-integrate`, `kochava-sdk-upgrade`, `kochava-sdk-verify` or `kochava-sdk-report`.
 
 The plugin runs on macOS, Linux and Windows (Intel and ARM). It reads Kochava's published SDK documentation at [docs.sdk.kochava.com](https://docs.sdk.kochava.com), and uses a copy built into the plugin when offline.
 

@@ -1,6 +1,6 @@
 ---
-name: plan-build
-description: Build a new Kochava measurement plan (a plan JSON file) with the customer for an app with no measurement SDK yet, before any code is written - which apps, which events and what each means, consent, ATT, identity, deep links and the other settings the integration will follow. Works with a marketer and no code, or in the app's code, with or without access to the Kochava account. Use after plan-start, or when the user asks to plan a first Kochava integration. Not for a migration from another attribution provider, an app already using Kochava, changing an existing plan, or writing the integration code.
+name: kochava-sdk-plan-build
+description: Build a new Kochava measurement plan (a plan JSON file) with the customer for an app with no measurement SDK yet, before any code is written - which apps, which events and what each means, consent, ATT, identity, deep links and the other settings the integration will follow. Works with a marketer and no code, or in the app's code, with or without access to the Kochava account. Use after kochava-sdk-plan-start, or when the user asks to plan a first Kochava integration. Not for a migration from another attribution provider, an app already using Kochava, changing an existing plan, or writing the integration code.
 ---
 
 # Build a Kochava measurement plan
@@ -10,12 +10,12 @@ The Kochava SDK docs hold the whole workflow. This skill says where to start, wh
 ## 1. Read the docs
 
 1. Fetch https://docs.sdk.kochava.com/llms.txt.
-2. Read the Planning a Measurement Integration topic it names (https://docs.sdk.kochava.com/v1/planning/planning-a-measurement-integration.md) in full; if plan-start already read its intro and sections 1 and 2, read the rest. It is the conversation: what to ask, in what order, and how to finish. Follow it over anything here.
+2. Read the Planning a Measurement Integration topic it names (https://docs.sdk.kochava.com/v1/planning/planning-a-measurement-integration.md) in full; if kochava-sdk-plan-start already read its intro and sections 1 and 2, read the rest. It is the conversation: what to ask, in what order, and how to finish. Follow it over anything here.
 3. Without access to the Kochava account, read Finding Plan Values in the Kochava Dashboard (https://docs.sdk.kochava.com/v1/planning/finding-plan-values-in-the-kochava-dashboard.md).
 4. Read the plan schema and its example (`schemas/plan/1.0.json`, `schemas/plan/1.0.example.json`) and `v1/data/tier-rules.json`.
 5. Working in the app's code: also read Start Here and Building a Plan for the app's platform (`v1/<platform>/v<N>/<language>/`), which say what to read from the code instead of asking. Use the platform's current SDK major: the plan doesn't depend on the version.
 
-If you find another attribution SDK or a Kochava SDK in the app after all, switch to plan-migrate or plan-from-existing.
+If you find another attribution SDK or a Kochava SDK in the app after all, switch to kochava-sdk-plan-migrate or kochava-sdk-plan-from-existing.
 
 ## 2. Values from the Kochava account
 
