@@ -1,11 +1,11 @@
 ---
 name: kochava-sdk-plan-migrate
-description: Build a Kochava measurement plan for an app that measures with another attribution provider (AppsFlyer, Adjust, Branch or Singular), mapping its events, deep links and settings into the plan - from that provider's account, the app's code, or what the customer copies from its dashboard. Use after kochava-sdk-plan-start, or when the user asks to move from another attribution provider to Kochava. Builds the plan only; nothing in the app changes. Not for an app with no measurement SDK or one already using Kochava.
+description: Build a Kochava measurement plan for an app that measures with another attribution provider (AppsFlyer, Adjust, Branch or Singular), mapping its events, deep links and settings into the plan - from that provider's account, the app's code, or what the customer copies from its dashboard. Use after kochava-sdk-plan-start, or when the user asks to move from another attribution provider to Kochava. Builds the plan only; nothing in the app changes (to carry out the move in the app, kochava-sdk-integrate integrates from the plan). Not for an app with no measurement SDK or one already using Kochava.
 ---
 
 # Plan a migration to Kochava
 
-A migration only builds the plan: the developer integrates from it later, as for any plan. Working in the app's code, still write the competitor topic's `migration_before` report as it says, as a JSON file beside the plan file (`kochava-report-migration-before.json`, following `schemas/report/1.0.example.json`): it records the integration as found, and the integration compares against it. Building the plan changes nothing in the app.
+A migration only builds the plan: the developer integrates from it later, as for any plan. Working in the app's code, still write the competitor topic's `migration_before` report as it says, with `kochava_write_report` (`purpose` `migration_before`), which checks it against report format 1.0 and saves it in the project as `kochava-report-migration-before.json`, apart from the main report (without that tool, write that file yourself, following `schemas/report/1.0.example.json`): it records the integration as found, and the integration compares against it. Building the plan changes nothing in the app.
 
 ## 1. Read the docs
 
