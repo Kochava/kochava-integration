@@ -14,14 +14,14 @@ Fetch https://docs.sdk.kochava.com/llms.txt (the short root index; the topics he
 ## 2. Find out
 
 1. **The goal:** a first integration, a move from another attribution provider, a plan for an app that already uses Kochava (including a request to upgrade its SDK), or a change to what's measured.
-2. **An existing plan:** a plan file (`formatVersion` and `plan.id`) in the project or from the customer. If there is one, read it and, unless the customer already said where it came from (such as "the developer sent it back"), ask whether it's the current version: Kochava's tools don't store plans, so only the customer can say. A plan with `plan.status` `draft` is a draft someone else started (Planning, section 9). Several plan files for the same product, such as a draft from the code and one from the marketer, are drafts to merge: ask whether to merge them.
+2. **An existing plan:** a plan file (`formatVersion` and `plan.id`) in the project or from the customer. If there is one, read it and, unless the customer already said where it came from (such as "the developer sent it back"), ask whether it's the current version: Kochava's tools don't store plans, so only the customer can say. A plan with `plan.status` `draft` is a draft someone else started (Planning, section 14). Several plan files for the same product, such as a draft from the code and one from the marketer, are drafts to merge: ask whether to merge them.
 3. **Who is here:** a marketer, a developer, or one person doing both. Planning, section 2, says who decides what.
 4. **What can be read:**
     - the app's code (an agent working in the project);
     - the Kochava account (Kochava MCP tools in this session);
     - the other attribution provider's account (an MCP connector to it in this session);
     - otherwise the customer copies values from the dashboards.
-    - written answers the team already has, such as a filled-in planning sheet, notes or an email: the next skill reads them first, as Planning section 2 says ("Written answers").
+    - written answers the team already has, such as a filled-in planning sheet, notes or an email: the next skill reads them first, as Planning section 2 says ("Planning material").
 5. **What's in the app already** (from the code, or ask): no measurement SDK, another attribution provider's SDK (AppsFlyer, Adjust, Branch, Singular; an analytics SDK such as Firebase Analytics isn't one), or a Kochava SDK. Ask a marketer in business terms: which attribution provider, if any, they use today. Their word is enough to route; the code or the account's received events confirm it later.
 
 Items 1 and 5 can often be one question; with a plan, skip item 5. When nobody here knows what's in the app, assume no measurement SDK, and make "no other attribution SDK in the app" an open question for the developer. Read only what you need to route; the next skill reads the rest of the account when the conversation reaches it.

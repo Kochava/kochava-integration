@@ -5,7 +5,7 @@ description: Build a Kochava measurement plan for an app that measures with anot
 
 # Plan a migration to Kochava
 
-A migration only builds the plan: the developer integrates from it later, as for any plan. Working in the app's code, still write the competitor topic's `migration_before` report as it says, with `kochava_write_report` (`purpose` `migration_before`), which checks it against report format 1.0 and saves it in the project as `kochava-report-migration-before.json`, apart from the main report (without that tool, write that file yourself, following `schemas/report/1.0.example.json`): it records the integration as found, and the integration compares against it. Building the plan changes nothing in the app.
+A migration only builds the plan: the developer integrates from it later, as for any plan. Working in the app's code, still write the competitor topic's `migration_before` report as it says, with `kochava_write_report` (`purpose` `migration_before`), which checks it against the report format and saves it in the project as `kochava-report-migration-before.json`, apart from the main report (without that tool, write that file yourself, following `schemas/report/0.2.0.example.json`): it records the integration as found, and the integration compares against it. Building the plan changes nothing in the app.
 
 ## 1. Read the docs
 
@@ -23,11 +23,11 @@ Read it from the best source in this session, in this order:
 
 The code shows only the apps that codebase builds: ask which other apps the product ships, and whether the provider measures them too.
 
-Whichever source: every event and parameter name is still the customer's decision (propose names, each a proposal with a confirm question until confirmed), and what only the code can show is an open question for the developer. Record the old names in `migration.eventMap`, the provider in `migration.from`, and ask whether Kochava replaces it or both run for a while (`migration.cutover`).
+Whichever source: every event and parameter name is still the customer's decision (propose names, each a proposal with a confirm question until confirmed), and what only the code can show is an open question for the developer. Record the provider as an entry under `migration.entries` (its key, such as `appsflyer`), its old event names in that entry's `eventMap`, and ask whether Kochava replaces it or both run for a while, and until when (the entry's `cutover`).
 
 ## 3. The rest of the plan
 
-Continue with Planning's areas for everything the old setup doesn't answer, following kochava-sdk-plan-build's conversation rules (section 3) and values from the Kochava account (section 2). The provider's link domains are never SmartLink domains: recreating live links as SmartLinks is a setup task.
+Continue with Planning's topics for everything the old setup doesn't answer, following kochava-sdk-plan-build's conversation rules (section 3) and values from the Kochava account (section 2). The provider's link domains are never SmartLink domains: recreating live links as SmartLinks is a setup task.
 
 ## 4. Finish
 
