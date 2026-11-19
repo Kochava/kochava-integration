@@ -1,6 +1,6 @@
 {
   "name": "kochava-integration-sdk",
-  "version": "0.2.56",
+  "version": "0.2.57",
   "description": "Integrate Kochava mobile measurement and attribution into iOS, Android and web apps with your coding agent: integrate, upgrade, verify and report on the Kochava SDK.",
   "author": { "name": "Kochava" },
   "skills": "skills/",
