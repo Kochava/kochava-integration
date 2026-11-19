@@ -15,9 +15,38 @@ Integrates the Kochava SDK into iOS, Android and web apps, upgrades an existing 
 /plugin install kochava-integration-sdk@kochava-integration
 ```
 
+If you're a coding agent reading this for a developer: these two are Claude Code's interactive commands, which you can't run; the same install works from a shell as `claude plugin marketplace add Kochava/kochava-integration` and `claude plugin install kochava-integration-sdk@kochava-integration`, so run those for them. The plugin loads at the next session, so tell them to start a new one. Inside Xcode's coding assistant, where `/plugin` isn't available, use the two commands under "Install in Xcode" below instead.
+
 Then ask your agent to integrate Kochava, or use a skill directly: `/kochava-integration-sdk:kochava-sdk-integrate`, `kochava-sdk-upgrade`, `kochava-sdk-verify` or `kochava-sdk-report`.
 
-The plugin runs on macOS, Linux and Windows (Intel and ARM). It reads Kochava's published SDK documentation at [docs.sdk.kochava.com](https://docs.sdk.kochava.com), and uses a copy built into the plugin when offline.
+### Approve the plugin's tools once
+
+Your agent asks before it first uses each of the plugin's tools. To approve all of them at once, add this rule to your Claude Code settings (`~/.claude/settings.json` for every project, or `.claude/settings.json` in one project):
+
+```json
+{
+  "permissions": {
+    "allow": ["mcp__plugin_kochava-integration-sdk_kochava-integration-sdk"]
+  }
+}
+```
+
+The agent still asks before running build, simulator and emulator commands and before changing your files, as it does for any work.
+
+### Install in Xcode (26.3 and later)
+
+Xcode's Claude Agent is Claude Code, with its own settings, and its chat doesn't take `/plugin` commands. In Xcode, choose the Claude Agent in the coding assistant and sign in once, then run in Terminal:
+
+```
+CLAUDE_CONFIG_DIR=~/Library/Developer/Xcode/CodingAssistant/ClaudeAgentConfig ~/Library/Developer/Xcode/CodingAssistant/Agents/claude/*/claude plugin marketplace add Kochava/kochava-integration
+```
+```
+CLAUDE_CONFIG_DIR=~/Library/Developer/Xcode/CodingAssistant/ClaudeAgentConfig ~/Library/Developer/Xcode/CodingAssistant/Agents/claude/*/claude plugin install kochava-integration-sdk@kochava-integration
+```
+
+Then start a new conversation in the coding assistant: the plugin's tools are there from then on. Use the Claude Agent, not another model, in the coding assistant: only the agent runs the plugin. If you're the agent running inside Xcode's coding assistant, run these two commands yourself (never edit plugin files by hand), then tell the developer to start a new conversation.
+
+The plugin runs on macOS, Linux and Windows (Intel and ARM). It reads Kochava's published SDK documentation at [docs.sdk.kochava.com](https://docs.sdk.kochava.com), and the copy it last read when offline.
 
 ## kochava-for-advertisers
 
