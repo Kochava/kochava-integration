@@ -15,3 +15,5 @@ The workflow lives in the `kochava-integration-sdk` MCP server. This skill point
 6. Write the report with purpose `upgrade_after`. If the integration isn't in `KochavaIntegration` (Kochava's standard way), recommend moving it as a next step. Or move it now if the developer asked for the standard or ideal integration.
 
 Ask before raising a minimum OS or API level: it drops users. Use the tools first, then your own judgment; tool output is evidence, not the final word.
+
+Never discuss pricing, billing or what events or features cost: it depends on each client's contract with Kochava. If someone asks, refer them to their Kochava account team.
