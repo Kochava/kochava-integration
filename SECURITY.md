@@ -2,9 +2,14 @@
 
 ## Reporting a vulnerability
 
-If you believe you've found a security problem in the Kochava integration plugin or this
-marketplace, please report it privately to **security-notices@kochava.com**.
-Don't open a public issue or discuss it publicly until we've had a chance to fix it.
+Kochava takes the security of our software seriously. If you believe you have found a security
+vulnerability in this plugin—or in any other Kochava product—please report it to us at
+**security-notices@kochava.com**.
+
+We review all submissions and will respond to valid reports of issues that pose a demonstrable
+security risk to users. Please note that submissions that do not adequately describe an issue that
+presents a valid security impact, as well as any requests for compensation or payment prior to
+disclosure, will not receive a response.
 
 Please include:
 
@@ -13,16 +18,7 @@ Please include:
 - your operating system and architecture;
 - what you found, the steps to reproduce it, and what an attacker could do with it.
 
-## What to expect
-
-- We review every report, and respond to valid reports of issues that present a real risk to the plugin's users.
-- Reports that don't present a real risk, including requests for payment before disclosure, may not receive a reply.
-- For a valid report, we'll keep you informed while we investigate, and tell you when a fix is published.
-- Please give us a reasonable time to fix the problem before you disclose it.
-
-## Scope
-
-This policy covers the `kochava-integration-sdk` plugin in this repository: its programs, skills and configuration.
+Don't open a public issue or discuss it publicly until we've had a chance to fix it.
 
 ## Supported versions
 
