@@ -23,6 +23,39 @@ In Claude's apps and ChatGPT, add the marketplace `Kochava/kochava-integration` 
 
 ## Sign-in
 
-Claude Code and Cursor send the `authentication-key` header from the `KOCHAVA_API_KEY` environment variable. Without it, only the Free App Analytics sign-up tools work: use them to create an account and get a key, then set the variable.
+Sign in with your Kochava account through the **Kochava for Advertisers** connector. You don't need an API key. Without signing in, only the Free App Analytics sign-up tools work.
 
-Claude's apps (Desktop, claude.ai, Cowork) and ChatGPT can't send a key; they connect with OAuth, which isn't available yet. Until it is, the plugin works fully only in Claude Code and Cursor.
+### Claude's apps (claude.ai, Desktop, Cowork)
+
+Open the plugin's **Connectors** tab and connect **Kochava for Advertisers**, or add it from the connector directory. Sign in with your Kochava account. If you belong to more than one account, choose the one to use.
+
+### Claude Code
+
+If you sign in to Claude Code with your claude.ai account, Claude Code uses the Kochava for Advertisers connector you connected on claude.ai. There's nothing else to set up.
+
+Without the connector, for example when Claude Code uses an API key, Bedrock or Vertex, use the API key setup below. Signing in through the plugin's own `kochava` entry isn't available yet.
+
+If you use the connector, `/mcp` lists the plugin's entry as needing sign-in. You can ignore it or turn it off.
+
+To see what's connected, run `/mcp` in a session. `claude mcp list` can show a connector's state out of date.
+
+#### Headless and CI (`claude -p`, the Agent SDK, VS Code)
+
+In these sessions, the Kochava for Advertisers connector takes priority over the plugin's entry. If your claude.ai account has the connector, Claude Code doesn't use the plugin's entry there, even when the connector needs you to sign in again. Then no Kochava tools are available. To keep them, either:
+
+- keep the Kochava for Advertisers connector signed in on claude.ai, or
+- add the API-key entry below, which takes priority everywhere.
+
+### Use an API key instead
+
+To connect with a Kochava API key, add the server yourself. Your entry replaces the plugin's and the connector's:
+
+```
+claude mcp add kochava --scope user --transport http https://analytics.mcp.kochava.com/mcp --header 'authentication-key: ${KOCHAVA_API_KEY}'
+```
+
+Keep the single quotes. Claude Code stores the `${KOCHAVA_API_KEY}` placeholder, not your key, and reads the variable each time it starts. Set `KOCHAVA_API_KEY` in your shell before you start Claude Code. A free account from the Free App Analytics sign-up gives you a key.
+
+### Cursor
+
+Cursor sends the `authentication-key` header from the `KOCHAVA_API_KEY` environment variable.

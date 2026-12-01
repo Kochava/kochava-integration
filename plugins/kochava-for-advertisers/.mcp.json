@@ -3,8 +3,10 @@
     "kochava": {
       "type": "http",
       "url": "https://analytics.mcp.kochava.com/mcp",
-      "headers": {
-        "authentication-key": "${KOCHAVA_API_KEY:-}"
+      "oauth": {
+        "clientId": "c7d6b267-0ec2-4a0c-9f4e-0be1d484ad0a",
+        "callbackPort": 47823,
+        "scopes": "k4a.mcp.access"
       }
     }
   }
