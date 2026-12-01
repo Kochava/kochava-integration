@@ -33,7 +33,7 @@ Open the plugin's **Connectors** tab and connect **Kochava for Advertisers**, or
 
 If you sign in to Claude Code with your claude.ai account, Claude Code uses the Kochava for Advertisers connector you connected on claude.ai. There's nothing else to set up.
 
-The plugin also includes its own `kochava` server entry, so you can sign in from Claude Code without the connector, for example when Claude Code uses an API key, Bedrock or Vertex. Run `/mcp`, select `plugin:kochava-for-advertisers:kochava`, and choose **Authenticate**.
+Without the connector, for example when Claude Code uses an API key, Bedrock or Vertex, use the API key setup below. Signing in through the plugin's own `kochava` entry isn't available yet.
 
 If you use the connector, `/mcp` lists the plugin's entry as needing sign-in. You can ignore it or turn it off.
 
