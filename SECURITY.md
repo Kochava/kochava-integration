@@ -2,14 +2,13 @@
 
 ## Reporting a vulnerability
 
-Kochava takes the security of our software seriously. If you believe you have found a security
-vulnerability in this plugin—or in any other Kochava product—please report it to us at
-**security-notices@kochava.com**.
+Kochava takes the security of our software seriously. If you believe you have found a relevant
+security vulnerability, please report it to us at **security-notices@kochava.com**.
 
 We review all submissions and will respond to valid reports of issues that pose a demonstrable
-security risk to users. Please note that submissions that do not adequately describe an issue that
-presents a valid security impact, as well as any requests for compensation or payment prior to
-disclosure, will not receive a response.
+security risk to users. Please note that submissions that do not adequately describe an issue, or
+describe an issue that does not represent a valid security impact, as well as any requests for
+compensation or payment prior to disclosure, will not receive a response.
 
 Please include:
 
