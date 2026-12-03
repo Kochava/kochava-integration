@@ -46,6 +46,13 @@ CLAUDE_CONFIG_DIR=~/Library/Developer/Xcode/CodingAssistant/ClaudeAgentConfig ~/
 
 Then start a new conversation in the coding assistant: the plugin's tools are there from then on. Use the Claude Agent, not another model, in the coding assistant: only the agent runs the plugin. If you're the agent running inside Xcode's coding assistant, run these two commands yourself (never edit plugin files by hand), then tell the developer to start a new conversation.
 
+### Install in VS Code or Android Studio
+
+Both run Claude Code itself, so the install is the same two `/plugin` commands as above.
+
+- **VS Code:** type them in the Claude Code panel. If the panel answers that `/plugin` isn't available, update the Claude Code extension (and VS Code), then try again. Or run the `claude plugin` commands above in VS Code's terminal and reload the window.
+- **Android Studio:** install Anthropic's **Claude Code [Beta]** plugin from Settings → Plugins → Marketplace (other plugins with similar names come from other publishers), open your project, and start Claude with its button in the toolbar. It opens Claude Code in the IDE's terminal, where `/plugin` works.
+
 The plugin runs on macOS, Linux and Windows (Intel and ARM). It reads Kochava's published SDK documentation at [docs.sdk.kochava.com](https://docs.sdk.kochava.com), and the copy it last read when offline.
 
 ## kochava-for-advertisers
