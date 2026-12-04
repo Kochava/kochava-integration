@@ -99,6 +99,8 @@ Kochava for Advertisers in your AI tool, through Kochava's hosted MCP server: qu
 /plugin install kochava-for-advertisers@kochava-integration
 ```
 
-Set `KOCHAVA_API_KEY` to your Kochava API key to reach your account; without one, it can create a free account and key for you. Then ask your agent about your Kochava data, or to plan your Kochava measurement (`/kochava-for-advertisers:kochava-sdk-plan-start`). In Claude's apps and ChatGPT, add this marketplace from the plugins settings; reading your account there needs sign-in support that isn't available yet.
+Sign in with your Kochava account through the **Kochava for Advertisers** connector; you don't need an API key. In Claude's apps (claude.ai, Desktop, Cowork), add this marketplace from the plugins settings, then connect Kochava for Advertisers from the plugin's **Connectors** tab. Claude Code signed in with your claude.ai account uses that connector. Without it, for example when Claude Code uses an API key, Bedrock or Vertex, connect with a Kochava API key instead. The [plugin's README](plugins/kochava-for-advertisers/README.md#sign-in) has the steps for each tool. Without signing in, you can still create a free account in the conversation.
+
+Then ask your agent about your Kochava data, or to plan your Kochava measurement (`/kochava-for-advertisers:kochava-sdk-plan-start`).
 
 Documentation: [support.kochava.com](https://support.kochava.com)
