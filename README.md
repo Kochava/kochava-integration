@@ -6,7 +6,7 @@ Agent plugins that bring Kochava into your AI tools: Kochava for Advertisers, an
 
 ## kochava-integration-sdk
 
-Integrates the Kochava SDK into iOS, Android and web apps, upgrades an existing integration, verifies it on a device and with Kochava, and writes a report of what was done. It works from a Kochava measurement plan, or from what you ask for.
+Integrates the Kochava SDK into Apple, Android and web apps, and apps built with React Native, Flutter, Cordova, .NET MAUI or Unity; upgrades an existing integration, verifies it on a device and with Kochava, and writes a report of what was done. It works from a Kochava measurement plan, or from what you ask for.
 
 ### Install in Claude Code
 
@@ -52,6 +52,28 @@ Both run Claude Code itself, so the install is the same two `/plugin` commands a
 
 - **VS Code:** type them in the Claude Code panel. If the panel answers that `/plugin` isn't available, update the Claude Code extension (and VS Code), then try again. Or run the `claude plugin` commands above in VS Code's terminal and reload the window.
 - **Android Studio:** install Anthropic's **Claude Code [Beta]** plugin from Settings → Plugins → Marketplace (other plugins with similar names come from other publishers), open your project, and start Claude with its button in the toolbar. It opens Claude Code in the IDE's terminal, where `/plugin` works.
+
+### Install in OpenAI Codex
+
+In a terminal, signed in to Codex (`codex login`):
+
+```
+codex plugin marketplace add Kochava/kochava-integration
+codex plugin add kochava-integration-sdk@kochava-integration
+```
+
+`codex plugin list` then shows it installed, and `codex mcp list` shows its server. Codex brings in the plugin's skills and tools; start a new session and ask it to integrate Kochava.
+
+### Install in Google Antigravity
+
+Antigravity's CLI (`agy`) installs the plugin from a folder. Sign in once by running `agy`, then:
+
+```
+git clone https://github.com/Kochava/kochava-integration.git
+agy plugin install kochava-integration/plugins/kochava-integration-sdk
+```
+
+It installs the plugin's skills and its server, named `kochava`. Start a new session and ask it to integrate Kochava. To update, pull the clone and install again.
 
 The plugin runs on macOS, Linux and Windows (Intel and ARM). It reads Kochava's published SDK documentation at [docs.sdk.kochava.com](https://docs.sdk.kochava.com), and the copy it last read when offline.
 
