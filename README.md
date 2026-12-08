@@ -33,6 +33,17 @@ Your agent asks before it first uses each of the plugin's tools. To approve all 
 
 The agent still asks before running build, simulator and emulator commands and before changing your files, as it does for any work.
 
+### Update or uninstall in Claude Code
+
+To update, refresh the marketplace and then the plugin, and start a new session (refreshing the marketplace alone keeps the installed version):
+
+```
+claude plugin marketplace update kochava-integration
+claude plugin update kochava-integration-sdk@kochava-integration
+```
+
+To uninstall, run `claude plugin uninstall kochava-integration-sdk@kochava-integration`, and `claude plugin marketplace remove kochava-integration` if you no longer want the marketplace. Claude Code keeps the plugin's downloaded versions in `~/.claude/plugins/cache/kochava-integration`; delete that folder to free the space.
+
 ### Install in Xcode (26.3 and later)
 
 Xcode's Claude Agent is Claude Code, with its own settings, and its chat doesn't take `/plugin` commands. In Xcode, choose the Claude Agent in the coding assistant and sign in once, then run in Terminal:
