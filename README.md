@@ -90,7 +90,7 @@ The plugin runs on macOS, Linux and Windows (Intel and ARM). It reads Kochava's 
 
 ## kochava-for-advertisers
 
-Kochava for Advertisers in your AI tool, through Kochava's hosted MCP server: query live attribution and analytics data, run reports, and manage campaigns, trackers and segments. Its planning skills work out with you the measurement plan your developer integrates the Kochava SDK from, starting from your own plan document, your Kochava account, an existing integration or another attribution provider. No account needed to start: create a free account in the conversation.
+Kochava for Advertisers in your AI tool, through Kochava's hosted MCP server: query live attribution and analytics data, run reports, and manage campaigns, trackers and segments. Its planning skills work out with you the measurement plan your developer integrates the Kochava SDK from, starting from your own plan document, your Kochava account, an existing integration or another MMP (mobile measurement partner). No account needed to start: create a free account in the conversation.
 
 ### Install in Claude Code
 

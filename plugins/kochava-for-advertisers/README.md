@@ -7,8 +7,14 @@ Kochava for Advertisers in your AI tool. Kochava for Advertisers is Kochava's om
 - **Get started without an account:** review the Free App Analytics terms and create a free account, with its API key, in the conversation.
 - **Analytics and reporting:** list your apps, query attribution and analytics data, events, funnels, lifetime value and retention.
 - **Reports:** search report tables, run saved or new report queries and get their results.
+- **Apps:** create an app; read and update its settings, including which device identifiers the SDK collects; read its SKAdNetwork conversion model; and manage app groups.
+- **Events:** create events and update them.
 - **Campaigns, trackers and segments:** list, create and update them, with tracker metrics, media partners and agency networks.
-- **Plan a measurement integration:** the `kochava-sdk-plan-*` skills work out with you which apps, events, consent, deep links and settings the Kochava SDK integration will follow, from your own plan document, your Kochava account, an existing integration or another attribution provider. The result is a measurement plan your developer integrates from.
+- **Partners and postbacks:** list the partners set up on an app, read a partner's configuration, and set up postbacks from postback templates.
+- **Attribution and fraud:** read and set attribution windows, and read the account's fraud blocklists and allowlists.
+- **SmartLinks:** create SmartLinks, list the networks they can use, and list an app group's custom SmartLink subdomains.
+- **Cost data:** list cost configurations, and backfill cost data over a date range.
+- **Plan a measurement integration:** the `kochava-sdk-plan-*` skills work out with you which apps, events, consent, deep links and settings the Kochava SDK integration will follow, from your own plan document, your Kochava account, an existing integration or another MMP (mobile measurement partner). The result is a measurement plan your developer integrates from.
 
 ## Install
 
@@ -19,7 +25,7 @@ In Claude Code:
 /plugin install kochava-for-advertisers@kochava-integration
 ```
 
-In Claude's apps, add the marketplace `Kochava/kochava-integration` from the plugins settings, or upload the zip from a build.
+In Claude's apps, add the marketplace `Kochava/kochava-integration` from the plugins settings.
 
 ## Sign-in
 
