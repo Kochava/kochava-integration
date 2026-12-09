@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "kochava": {
+      "url": "https://analytics.mcp.kochava.com/mcp",
+      "headers": {
+        "authentication-key": "${env:KOCHAVA_API_KEY}"
+      }
+    }
+  }
+}

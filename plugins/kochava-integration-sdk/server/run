@@ -1,0 +1,15 @@
+#!/bin/sh
+# Starts kochava-integration-sdk for this machine: the plugin carries a build for each OS and
+# CPU under server/<os>-<arch>/. Windows uses run.cmd beside this file instead.
+here=$(dirname "$0")
+case $(uname -s) in
+  Darwin) os=darwin ;;
+  Linux) os=linux ;;
+  *) echo "kochava-integration-sdk: no build for $(uname -s)" >&2; exit 1 ;;
+esac
+case $(uname -m) in
+  x86_64 | amd64) arch=amd64 ;;
+  arm64 | aarch64) arch=arm64 ;;
+  *) echo "kochava-integration-sdk: no build for $(uname -m)" >&2; exit 1 ;;
+esac
+exec "$here/$os-$arch/kochava-integration-sdk" "$@"

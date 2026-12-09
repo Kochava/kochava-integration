@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kochava-integration-sdk": {
+      "command": "${CURSOR_PLUGIN_ROOT}/server/run",
+      "args": ["mcp"]
+    }
+  }
+}

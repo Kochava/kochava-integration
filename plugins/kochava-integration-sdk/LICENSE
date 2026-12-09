@@ -1,0 +1,32 @@
+Kochava Integration Plugin License
+
+Copyright (c) 2026 Kochava, Inc. All rights reserved.
+
+By installing or using the software, instruction files, and documentation in this repository (the "Plugin"), you agree to this license. If you are installing the Plugin for a company or for a client, you agree on their behalf and confirm you have authority to do so.
+
+1. Scope. This license covers the Plugin only. It does not cover the open-source components listed in THIRD_PARTY_NOTICES.md, which are licensed under their own terms, and nothing in this license limits your rights under those terms. It also does not grant any right to use Kochava's services or SDKs, which are governed by the Kochava Terms of Service (https://www.kochava.com/legal/terms-of-service/) or your separate agreement with Kochava.
+
+2. License. Kochava grants you a non-exclusive, non-transferable, non-sublicensable, revocable, royalty-free license to install and use the Plugin, including with AI coding assistants, solely to integrate Kochava SDKs into applications you develop for yourself or for your clients. You may modify the instruction files for your own internal use.
+
+3. Code added to your application. "Integration Code" means code that the Plugin, or an AI coding assistant using the Plugin, adds to your application. You may use, copy, modify, and distribute Integration Code as part of your application. Integration Code does not include the Kochava SDKs themselves, which remain under their own terms.
+
+4. Restrictions. Except as this license or applicable law permits, you may not:
+   - redistribute, sell, sublicense, or publish the Plugin or any modified version of it, other than Integration Code within your application, and other than forks within GitHub that GitHub's Terms of Service permit for public repositories;
+   - reverse engineer, decompile, or disassemble the compiled programs in the Plugin; or
+   - use the Plugin to build or train a product or service that competes with Kochava.
+
+5. AI coding assistants. The Plugin gives instructions to an AI coding assistant that you choose and control. Kochava does not control that assistant or its output. You are responsible for reviewing and testing every change it makes before you ship it.
+
+6. Data. The Plugin runs on your computer and sends no usage data or telemetry. It does not send your source code or files to Kochava. To check your integration and keep its guidance current, it makes these requests: (a) your app GUID and platform, to Kochava's configuration service, to confirm the GUID is valid; (b) your app GUID and the install ID from your app's own log, to Kochava's measurement service, to confirm Kochava received your app's install; (c) requests to read Kochava's public SDK documentation (docs.sdk.kochava.com) and the list of SDK releases in Kochava's public GitHub repositories; and (d) one request to cdn.sdk.kochava.com, to check network access when you run its diagnostics. Like any web request, these carry your network's IP address. Kochava handles this data under its privacy policy (https://www.kochava.com/support-privacy/). What the Plugin shows your AI coding assistant is handled under that assistant's own terms.
+
+7. Third-party components. The Plugin includes open-source software licensed under its own terms, listed with those terms in THIRD_PARTY_NOTICES.md.
+
+8. Disclaimer. THE PLUGIN IS PROVIDED "AS IS" AND "AS AVAILABLE," WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. KOCHAVA DOES NOT WARRANT THAT THE PLUGIN, OR ANY CODE AN AI CODING ASSISTANT PRODUCES USING IT, WILL BE ERROR-FREE OR SUITABLE FOR YOUR APPLICATION.
+
+9. Limitation of liability. TO THE MAXIMUM EXTENT PERMITTED BY LAW, KOCHAVA WILL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR FOR LOST PROFITS, DATA, OR BUSINESS, ARISING FROM THE PLUGIN OR ANY INTEGRATION CODE, AND KOCHAVA'S TOTAL LIABILITY FOR ALL CLAIMS RELATING TO THE PLUGIN WILL NOT EXCEED US$100.
+
+10. Termination. This license ends automatically if you breach it, and Kochava may end it at any time on notice. When it ends, you must stop using and delete the Plugin. Your right to use and distribute Integration Code already in your application survives, as do Sections 4 and 7 through 12.
+
+11. Governing law & Dispute Resolution. This license is governed by the laws of the State of California, without regard to its conflict-of-laws rules. Any dispute, claim, or controversy arising out of or relating to this license or the Plugin, including its formation, scope, or validity, will be resolved by binding arbitration administered by the American Arbitration Association under its Commercial Arbitration Rules (or its Consumer Arbitration Rules where those rules apply). A single arbitrator will conduct the arbitration in English, seated in Spokane, Washington. The arbitrator may allow hearings by video or decide the matter on written submissions. Judgment on the award may be entered in any court of competent jurisdiction.
+
+12. Relationship to your Kochava agreement. If you or your company have a written agreement with Kochava that expressly covers the Plugin, that agreement controls over this license where they conflict.

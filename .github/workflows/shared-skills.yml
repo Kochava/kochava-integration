@@ -1,0 +1,34 @@
+# The planning skills ship in two plugins: kochava-integration-sdk (published from
+# Kochava/kochava-integration-sdk, their source) and kochava-for-advertisers. A skill folder
+# both plugins have must be identical in both, or agents with both installed get two different
+# workflows under one name. kochava-integration-sdk's release PR refreshes the shared skills;
+# this check catches a change that reaches only one copy.
+name: shared-skills
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  shared-skills:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Skills both plugins have are identical
+        run: |
+          a=plugins/kochava-integration-sdk/skills
+          b=plugins/kochava-for-advertisers/skills
+          status=0
+          for dir in "$b"/*/; do
+            skill=$(basename "$dir")
+            [ -d "$a/$skill" ] || continue
+            if ! diff -r "$a/$skill" "$b/$skill"; then
+              echo "::error::$skill differs between kochava-integration-sdk and kochava-for-advertisers. Change it in Kochava/kochava-integration-sdk (plugin/common/skills); its release PR updates both."
+              status=1
+            fi
+          done
+          exit $status

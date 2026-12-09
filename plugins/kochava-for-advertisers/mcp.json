@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kochava": {
+      "type": "streamable-http",
+      "url": "https://analytics.mcp.kochava.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "kochava-for-advertisers",
+  "version": "1.7.0",
+  "description": "Kochava for Advertisers in your AI tool: query live attribution and analytics data, run reports, manage campaigns, trackers and segments, and plan a Kochava measurement integration. No account needed to start: create a free account in the conversation.",
+  "author": {
+    "name": "Kochava"
+  },
+  "skills": "skills/",
+  "mcpServers": "cursor-mcp.json"
+}
