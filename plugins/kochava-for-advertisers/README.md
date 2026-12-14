@@ -35,7 +35,7 @@ The [Kochava for Advertisers MCP server's README](https://github.com/Kochava/koc
 
 ### Claude's apps (claude.ai, Desktop, Cowork)
 
-Open the plugin's **Connectors** tab and connect **Kochava for Advertisers**, or add it from the connector directory. Sign in with your Kochava account. If you belong to more than one account, choose the one to use.
+Connect **Kochava for Advertisers** from the plugin's page (its **Connectors** section), or add it from the connector directory. Sign in with your Kochava account. If you belong to more than one account, choose the one to use.
 
 ### Claude Code
 
