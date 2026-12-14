@@ -32,7 +32,7 @@ What SKILL.md and Planning say isn't repeated here; this shows how it looks.
 
 **How it goes:**
 1. A few setup questions: who's answering, any planning material, and which product.
-2. Eight topics, in order: Basics, Privacy, Users, Events, Deep Links, Apple, Partners, Advanced. Each says what it decides and what's already known, then asks only what's left, one question at a time.
+2. Seven topics, in order: Basics, Privacy, Users, Events, Deep Links, Apple, Partners. Each says what it decides and what's already known, then asks only what's left, one question at a time.
 3. One short list of items few apps need.
 4. A summary for you to confirm. Then the plan is saved for your developer.
 
@@ -144,11 +144,11 @@ Next: Users.
 
 ## The edge list
 
-*Agent does: after Advanced, the last topic, lists the items few apps need from every topic, leaving out what's settled (no store receipts: the shop has its own checkout; the reviewer's way to the prompt: through onboarding).*
+*Agent does: after Partners, the last topic, lists the items few apps need from every topic, leaving out what's settled (no store receipts: the shop has its own checkout; the reviewer's way to the prompt: through onboarding).*
 
 **Dialog** (multi-select):
 
-> **The edge list**: All eight topics are covered. These apply to few apps; each line shows what the plan assumes. Pick any that apply to Starfall Shop, or none:
+> **The edge list**: All seven topics are covered. These apply to few apps; each line shows what the plan assumes. Pick any that apply to Starfall Shop, or none:
 >
 > **Basics:** moving from another MMP: none. An App Clip: not measured.
 >
@@ -158,15 +158,13 @@ Next: Users.
 >
 > **Events:** subscriptions: none.
 >
-> **Deep Links:** content only some shoppers can open: none. An email click-tracking domain: none.
+> **Deep Links:** an email click-tracking domain: none.
 >
 > **Apple:** a screen of the app's own explaining tracking before Apple's prompt: none.
->
-> **Advanced:** Kochava's install ID in the app: not used.
 > - **None of these (suggested)**: Keep what each line shows.
 > - **Privacy items**: Tell me which.
 > - **Basics, Users or Events items**: Tell me which.
-> - **Apple, Deep Links or Advanced items**: Tell me which.
+> - **Apple or Deep Links items**: Tell me which.
 
 *(With a client that has no multi-select, the lines are numbered and the person replies with the numbers that apply.)*
 
@@ -198,11 +196,11 @@ Next: Users.
 
 **Events:** Tutorial Complete (first onboarding finish), View (`name`, `content_id`), Purchase (`name`, `price` paid including tax and shipping, `currency` per order).
 
-**Deep Links:** product pages; unmatched links go home; a 15-second wait for new shoppers.
+**Deep Links:** product pages; a 15-second wait for new shoppers.
 
 **Apple:** the IDFA, with Apple's prompt at the end of onboarding, a 60-second wait and your text. No conversion model.
 
-**Partners:** none. **Advanced:** 5 gems for installs from Starfall Gems Launch.
+**Partners:** none.
 
 **Edge items you didn't pick** keep what they showed: no migration, App Clip, subscriptions, device ID of your own or screen before Apple's prompt.
 

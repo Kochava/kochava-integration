@@ -5,7 +5,7 @@ description: Map an app's current MMP (mobile measurement partner: AppsFlyer, Ad
 
 # Map a move from another MMP to Kochava
 
-This is fact finding: what the customer has on the other MMP, and how each piece maps to Kochava. It produces a mapping document, then hands back to kochava-sdk-plan-build, which builds the plan with the document as planning material, alongside anything else the customer has. Don't run Planning's eight topics here, and don't ask their questions: plan-build does, as a review of what the document settles.
+This is fact finding: what the customer has on the other MMP, and how each piece maps to Kochava. It produces a mapping document, then hands back to kochava-sdk-plan-build, which builds the plan with the document as planning material, alongside anything else the customer has. Don't run Planning's seven topics here, and don't ask their questions: plan-build does, as a review of what the document settles.
 
 Working in the app's code, still write the competitor topic's `migration_before` report as it says, with `kochava_write_report` (`purpose` `migration_before`), which checks it against the report format and saves it in the project as `kochava-report-migration-before.json`, apart from the main report (without that tool, write that file yourself, following `schemas/report/0.2.1.example.json`): it records the integration as found, and the integration compares against it. Nothing in the app changes.
 
